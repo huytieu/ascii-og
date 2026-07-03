@@ -1,0 +1,57 @@
+{
+  "name": "ascii-og",
+  "version": "0.1.0",
+  "description": "Turn animated ASCII art into looping GIF Open Graph cards and on-page animation, from one source.",
+  "main": "./src/index.mjs",
+  "scripts": {
+    "test": "node test/smoke.mjs",
+    "demo": "node scripts/build-demos.mjs"
+  },
+  "keywords": [
+    "ascii",
+    "ascii-art",
+    "animation",
+    "gif",
+    "animated-gif",
+    "open-graph",
+    "og-image",
+    "social-card",
+    "twitter-card",
+    "terminal",
+    "cli",
+    "donut"
+  ],
+  "author": "Huy Tieu <tqhuy1991@gmail.com> (https://huytieu.com)",
+  "license": "MIT",
+  "type": "module",
+  "homepage": "https://github.com/huytieu/ascii-og",
+  "bin": {
+    "ascii-og": "bin/cli.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@napi-rs/canvas": "^1.0.2",
+    "gifenc": "^1.0.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/huytieu/ascii-og.git"
+  },
+  "bugs": {
+    "url": "https://github.com/huytieu/ascii-og/issues"
+  },
+  "files": [
+    "src",
+    "bin",
+    "examples",
+    "assets/fonts",
+    "README.md",
+    "LICENSE"
+  ],
+  "exports": {
+    ".": "./src/index.mjs",
+    "./examples/*": "./examples/*"
+  }
+}
